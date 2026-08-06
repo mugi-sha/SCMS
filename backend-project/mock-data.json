@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$N0xGbfBwMY9af80TuiCp9.DNC17sM6EGp0esTEmBbTuKIKYzqE/ie"
+    }
+  ],
+  "suppliers": [
+    {
+      "supplierCode": "SUP001",
+      "supplierName": "Rwanda Supply Co.",
+      "telephone": "+250788000001",
+      "address": "KG 1 Ave, Kigali",
+      "email": "rsc@example.com"
+    },
+    {
+      "supplierCode": "SUP002",
+      "supplierName": "East Africa Traders",
+      "telephone": "+250788000002",
+      "address": "KN 5 Rd, Kigali",
+      "email": "eat@example.com"
+    },
+    {
+      "supplierCode": "SUP003",
+      "supplierName": "Global Imports Ltd",
+      "telephone": "+250788000003",
+      "address": "KK 15 Ave, Kigali",
+      "email": "gil@example.com"
+    }
+  ],
+  "shipments": [
+    {
+      "shipmentNumber": "SHP001",
+      "shipmentDate": "2026-06-01",
+      "shipmentStatus": "Delivered",
+      "destination": "Kigali Warehouse",
+      "supplierCode": "SUP001"
+    },
+    {
+      "shipmentNumber": "SHP002",
+      "shipmentDate": "2026-06-02",
+      "shipmentStatus": "In Transit",
+      "destination": "Musanze Depot",
+      "supplierCode": "SUP002"
+    },
+    {
+      "shipmentNumber": "SHP003",
+      "shipmentDate": "2026-06-03",
+      "shipmentStatus": "Pending",
+      "destination": "Huye Distribution",
+      "supplierCode": "SUP003"
+    },
+    {
+      "shipmentNumber": "1",
+      "shipmentDate": "2026-06-03",
+      "shipmentStatus": "In Transit",
+      "destination": "kigali",
+      "supplierCode": ""
+    },
+    {
+      "shipmentNumber": "1",
+      "shipmentDate": "2026-06-03",
+      "shipmentStatus": "In Transit",
+      "destination": "kigali",
+      "supplierCode": ""
+    }
+  ],
+  "deliveries": [
+    {
+      "deliveryCode": "DEL001",
+      "deliveryDate": "2026-06-01",
+      "quantityDelivered": 150,
+      "deliveryStatus": "Delivered",
+      "shipmentNumber": "SHP001"
+    },
+    {
+      "deliveryCode": "DEL002",
+      "deliveryDate": "2026-06-02",
+      "quantityDelivered": 80,
+      "deliveryStatus": "Pending",
+      "shipmentNumber": "SHP002"
+    },
+    {
+      "deliveryCode": "DEL003",
+      "deliveryDate": "2026-06-03",
+      "quantityDelivered": 200,
+      "deliveryStatus": "Pending",
+      "shipmentNumber": "SHP003"
+    },
+    {
+      "deliveryCode": "1",
+      "deliveryDate": "2026-06-03",
+      "quantityDelivered": "12",
+      "deliveryStatus": "Delivered",
+      "shipmentNumber": ""
+    }
+  ]
+}
